@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>color change</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <h1>click a buton to change background</h1>
+    <div class="buttons column">
+
+        
+        <button onclick="changecolor('red')">red</button>
+        <button onclick="changecolor('blue')">blue</button>
+        <button onclick="changecolor('green')">green</button>
+        <button onclick="randomcolor()">random clor</button>
+
+
+    </div>
+
+    <script>
+        function changecolor(color){
+documentbody.style.backgroundcolor=color;
+
+}
+function randomcolor(){
+const colors=['red','blue','green']
+const andomindex=maths.floor(mathsrandom()*color.lengths);
+document.body.style.backgroundcolor=colors[randomindex];
+
+}
+    </script>
+</body>
+</html>
